@@ -298,6 +298,8 @@ According to Indeed, the base salary of a machine learning engineer is **~\$145,
 | Name                              | Description                                                            |
 | --------------------------------- | ---------------------------------------------------------------------- |
 | [Kaggle](https://www.kaggle.com/) | Hundreds of free-to-use public datasets and data science competitions. |
+| [AI & ML Engineering Jobs 2026 (Tivrin Open Source)](https://github.com/Tivrin/ai-ml-engineering-jobs-2026) | Daily auto-updated open-source directory of direct-employer AI/ML/LLM roles paired with ATS resume templates and salary benchmarks. |
+
 
 ### Bootcamps, Courses & Certifications
 
